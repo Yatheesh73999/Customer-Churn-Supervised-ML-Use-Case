@@ -7,3 +7,5 @@ artifacts/
 Supervised_Learning_Messy_Customer_Churn.csv
 Cleaned_Customer_Churn.csv
 Cleaned_Customer_Churn*.csv
+!Supervised_Learning_Messy_Customer_Churn.csv
+!Cleaned_Customer_Churn.csv
