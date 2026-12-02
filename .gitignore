@@ -1,0 +1,9 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+artifacts/
+Supervised_Learning_Messy_Customer_Churn.csv
+Cleaned_Customer_Churn.csv
+Cleaned_Customer_Churn*.csv
